@@ -2,13 +2,13 @@ import type { Metadata, Viewport } from 'next'
 import './globals.css'
 
 export const metadata: Metadata = {
-  title: 'MUST Cafeteria | Campus food ordering',
-  description: 'Pre-order meals, pay with M-Pesa, and get served faster at Meru University of Science and Technology.',
+  title: 'Campus Plate | Campus food ordering',
+  description: 'Pre-order meals, pay with M-Pesa, and get served faster at Campus Plate.',
   manifest: '/manifest.webmanifest',
   icons: {
-    icon: '/must-official-logo.png',
-    shortcut: '/must-official-logo.png',
-    apple: '/must-official-logo.png',
+    icon: '/campus-plate-mark.png',
+    shortcut: '/campus-plate-mark.png',
+    apple: '/campus-plate-mark.png',
   },
 }
 
