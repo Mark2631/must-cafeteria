@@ -289,7 +289,7 @@ export default function Home() {
         <div className="header-inner">
           <button className="brand" onClick={() => navigate('home')} aria-label="MUST Cafeteria home">
             <Image src="/must-official-logo.png" alt="Meru University of Science and Technology emblem" width={66} height={66} priority />
-            <span><strong>MUST Cafeteria</strong><small>Meru University of Science & Technology</small></span>
+            <span><strong>MUST Cafeteria</strong><small>Meru University of Science and Technology</small></span>
           </button>
           <nav className="main-nav" aria-label="Main navigation">
             <button className={view === 'home' ? 'active' : ''} onClick={() => navigate('home')}>Order food</button>
@@ -428,9 +428,9 @@ export default function Home() {
       </main>
 
       <footer className="site-footer">
-        <div className="footer-main"><div className="footer-brand"><Image src="/must-official-logo.png" alt="Meru University of Science and Technology emblem" width={54} height={54} /><span><strong>MUST Cafeteria</strong><small>Meru University of Science & Technology</small></span></div><div className="footer-links"><a href="/terms">Terms & conditions</a><a href="/privacy">Privacy notice</a><a href="https://www.must.ac.ke/" target="_blank" rel="noreferrer">University website <ArrowRight size={13} /></a></div></div>
+        <div className="footer-main"><div className="footer-brand"><Image src="/must-official-logo.png" alt="Meru University of Science and Technology emblem" width={54} height={54} /><span><strong>MUST Cafeteria</strong><small>Meru University of Science and Technology</small></span></div><div className="footer-links"><a href="/terms">Terms & conditions</a><a href="/privacy">Privacy notice</a><a href="https://www.must.ac.ke/" target="_blank" rel="noreferrer">University website <ArrowRight size={13} /></a></div></div>
         <div className="footer-bottom"><span>Student-built demonstration prototype · Not an official university service.</span><span>Illustrative menu, pricing and payment flows.</span></div>
-        <div className="image-credits">Food photographs: Cmwaura (pilau, CC BY-SA 4.0); safaritravelplus (githeri and chapati, CC0); Ndungukamau (chapati dinner, CC BY-SA 4.0). Images are illustrative, not images of MUST cafeteria meals.</div>
+        <div className="image-credits">Food photographs: <a href="https://commons.wikimedia.org/wiki/File:Food_Kenya_Pilau.jpg" target="_blank" rel="noreferrer">Pilau by Cmwaura</a> and <a href="https://commons.wikimedia.org/wiki/File:Chapati_dinner.JPG" target="_blank" rel="noreferrer">chapati dinner by Ndungukamau</a> (CC BY-SA 4.0, used unmodified); <a href="https://commons.wikimedia.org/wiki/File:Githeri_Meal.jpg" target="_blank" rel="noreferrer">githeri by safaritravelplus</a> and <a href="https://commons.wikimedia.org/wiki/File:Chapati-1.jpg" target="_blank" rel="noreferrer">chapati by safaritravelplus</a> (CC0). Images are illustrative, not images of MUST cafeteria meals.</div>
       </footer>
 
       {itemCount > 0 && !checkoutOpen && <button className="floating-cart" onClick={() => setCheckoutOpen(true)}><span><ShoppingBag size={18} /> {itemCount} items</span><strong>{currency(cartTotal)} <ArrowRight size={17} /></strong></button>}
