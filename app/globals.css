@@ -267,3 +267,13 @@ a{color:var(--green)}
 .legal-shell .legal-updated{margin-top:35px;padding-top:14px;border-top:1px solid var(--line);font-size:10px;color:#89948c}
 .image-credits a{color:#63766a;text-decoration:underline}
 @media(max-width:600px){.legal-shell{padding:32px 17px 70px}.legal-intro{font-size:13px}.legal-shell h2{font-size:15px}}
+
+
+/* Mobile navigation occupies its own row in the sticky header. */
+@media(max-width:720px){
+  .header-inner{min-height:0;padding:0 15px;gap:8px;flex-wrap:wrap;row-gap:0}
+  .brand{order:1;flex:1 1 auto;min-width:0;padding:9px 0}
+  .header-actions{order:2;flex:0 0 auto}
+  .main-nav{position:static;order:3;display:flex;flex:1 0 100%;width:100%;justify-content:space-around;gap:3px;margin:0;padding:6px 0 8px;border-top:1px solid var(--line);background:transparent}
+  .main-nav button{flex:1 1 auto;text-align:center;padding:8px 5px;font-size:9px}
+}
