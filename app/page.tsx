@@ -3,7 +3,7 @@
 import Image from 'next/image'
 import { useEffect, useMemo, useState } from 'react'
 import {
-  ArrowRight, BadgeCheck, Check, CheckCircle2, ChevronDown, Clock3, CookingPot,
+  ArrowRight, Check, CheckCircle2, Clock3,
   CreditCard, History, Info, LayoutDashboard, Leaf, LockKeyhole, MapPin, Minus,
   Plus, Search, ShieldCheck, ShoppingBag, Sparkles, Ticket, Trash2, Utensils,
   WalletCards, X
